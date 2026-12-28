@@ -1,0 +1,8 @@
+map
+└── odom [static]
+    └── base_footprint [dynamic]
+        ├── chassis [static]
+        │   └── front_mid360 [static]
+        └── gimbal_yaw_fake [dynamic]
+
+Total edges: 5 (dynamic=2, static=3)
